@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="FutMensal">
+  <title>FutMensal</title>
+  <rect width="512" height="512" rx="114" fill="#0F1113"/>
+  <g transform="translate(85.33 85.33) scale(7.1111)">
+    <g stroke="#FFB020" stroke-width="2.5" opacity="0.55" stroke-linecap="round">
+      <line x1="24" y1="26" x2="24" y2="8"/>
+      <line x1="24" y1="26" x2="10" y2="18"/>
+      <line x1="24" y1="26" x2="38" y2="18"/>
+      <line x1="24" y1="26" x2="12" y2="35"/>
+      <line x1="24" y1="26" x2="36" y2="35"/>
+      <line x1="24" y1="26" x2="24" y2="42"/>
+      <line x1="10" y1="18" x2="12" y2="35"/>
+      <line x1="38" y1="18" x2="36" y2="35"/>
+    </g>
+    <g fill="#FFB020">
+      <circle cx="24" cy="26" r="5"/>
+      <circle cx="24" cy="8" r="4"/>
+      <circle cx="10" cy="18" r="4"/>
+      <circle cx="38" cy="18" r="4"/>
+      <circle cx="12" cy="35" r="4"/>
+      <circle cx="36" cy="35" r="4"/>
+      <circle cx="24" cy="42" r="4"/>
+    </g>
+  </g>
+</svg>
